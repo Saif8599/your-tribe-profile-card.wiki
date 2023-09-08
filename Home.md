@@ -1,1 +1,1 @@
-Welcome to the your-tribe-profile-card wiki!
+Hierbij zie je mijn schetsen tijdens de ontwerp fase
