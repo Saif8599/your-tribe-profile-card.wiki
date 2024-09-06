@@ -1,1 +1,1 @@
-Hierbij zie je mijn schetsen tijdens de ontwerp fase
+Hierbij zie je mijn schetsen tijdens het ontwerp fase
